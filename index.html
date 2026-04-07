@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patina | Marketplace & Archive</title>
+    <meta name="description"
+        content="Patina Marketplace: Document, archive, and buy/sell restored vintage garments with cryptographic provenance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Top Navigation (Marketplace Style) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Patina</span>
+            </div>
+
+            <div class="search-bar">
+                <select class="search-select">
+                    <option>All Archives</option>
+                    <option>For Sale</option>
+                    <option>Reference Only</option>
+                </select>
+                <div class="search-input-wrapper">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search by fabric, fade pattern, or repair method..." />
+                </div>
+                <button class="btn btn-primary search-btn">Find</button>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn btn-outline sell-btn" style="padding: 0.5rem 1rem;">
+                    <i data-lucide="plus-circle" style="width: 18px; margin-right: 4px;"></i> Sell
+                </button>
+                <a href="#" class="icon-link" id="openCartBtn" style="position: relative;">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="btn btn-secondary login-btn" id="openLoginModal">Log In</button>
+                <button class="btn btn-primary register-btn" id="openRegisterModal">Register</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Categories Bar -->
+    <div class="categories-bar">
+        <div class="categories-container">
+            <a href="#" class="cat-link active" data-filter="all">All Archive</a>
+            <a href="#" class="cat-link" data-filter="handbag">High-End Handbags</a>
+            <a href="#" class="cat-link" data-filter="jacket">Outerwear</a>
+            <a href="#" class="cat-link" data-filter="denim">Denim & Textiles</a>
+            <a href="#" class="cat-link" data-filter="footwear">Footwear</a>
+            <a href="#" class="cat-link" data-filter="archive">Museum Reference</a>
+        </div>
+    </div>
+
+    <main class="marketplace-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+            <div class="filter-section">
+                <h3>Listing Type</h3>
+                <label class="checkbox-label"><input type="checkbox" class="cb-type" value="sale" checked /> For
+                    Sale</label>
+                <label class="checkbox-label"><input type="checkbox" class="cb-type" value="archive" checked /> Archive
+                    Reference (Not for sale)</label>
+            </div>
+
+            <div class="filter-section">
+                <h3>Vibe & State</h3>
+                <label class="checkbox-label"><input type="checkbox" class="cb-condition" value="pristine" checked />
+                    Pristine / New</label>
+                <label class="checkbox-label"><input type="checkbox" class="cb-condition" value="excellent" checked />
+                    Excellent Heritage</label>
+                <label class="checkbox-label"><input type="checkbox" class="cb-condition" value="faded" checked />
+                    Vintage Patina</label>
+            </div>
+
+            <div class="filter-section">
+                <h3>Authentication</h3>
+                <label class="checkbox-label"><input type="checkbox" class="cb-repair" value="serial" checked /> Serial
+                    Number Verified</label>
+                <label class="checkbox-label"><input type="checkbox" class="cb-repair" value="none" checked /> No Modern
+                    Repairs</label>
+            </div>
+
+            <div class="filter-section">
+                <h3>Price Range</h3>
+                <div class="price-inputs">
+                    <input type="number" id="priceMin" placeholder="Min" />
+                    <span>-</span>
+                    <input type="number" id="priceMax" placeholder="Max" />
+                </div>
+            </div>
+        </aside>
+
+        <!-- Listings Catalog -->
+        <section class="catalog">
+            <div class="catalog-header">
+                <div class="sort-dropdown" style="margin-left: auto;">
+                    Sort by: <strong>Most Documented &nbsp;<i data-lucide="chevron-down"></i></strong>
+                </div>
+            </div>
+
+            <div class="listings-grid">
+                <!-- Item 1: LV Keepall -->
+                <div class="listing-card" data-category="handbag archive" data-type="sale" data-condition="pristine"
+                    data-repair="none" data-price="145000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="history"></i> 2 Log Entries</span>
+                            <span class="badge sale-tag">SEASONAL SALE</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1584917033904-491178331a71?auto=format&fit=crop&q=80&w=800"
+                            alt="Louis Vuitton Monogram Keepall" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Louis Vuitton Monogram Keepall Bandoulière 50</h3>
+                        <div class="price-container">
+                            <div class="item-price current">₹1,16,000</div>
+                            <div class="original-price">₹1,45,000</div>
+                            <div class="discount-percentage">(-20%)</div>
+                        </div>
+                        <div class="item-specs">
+                            <span>Serial: FL0120</span>
+                            <span>•</span>
+                            <span>Material: Monogram Canvas</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#bf9b30">LV</div>
+                            <div class="seller-details">
+                                <span class="seller-name">LuxuryCollector_IN</span>
+                                <span class="seller-rating">★ 4.9 (45 verified)</span>
+                            </div>
+                            <span class="item-location">Mumbai, MH</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="1"
+                            data-title="Louis Vuitton Monogram Keepall Bandoulière 50" data-price="116000"
+                            data-image="https://images.unsplash.com/photo-1584917033904-491178331a71?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 2: Gucci Bag -->
+                <div class="listing-card" data-category="handbag" data-type="sale" data-condition="excellent"
+                    data-repair="none" data-price="124000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> Entrupy
+                                Verified</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&q=80&w=800"
+                            alt="Gucci Dionysus Bag" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Gucci Dionysus GG Supreme Shoulder Bag</h3>
+                        <div class="item-price">₹1,24,000</div>
+                        <div class="item-specs">
+                            <span>Hardware: Silver-tone</span>
+                            <span>•</span>
+                            <span>Collection: 2022</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#006341">G</div>
+                            <div class="seller-details">
+                                <span class="seller-name">TheVintageVault</span>
+                                <span class="seller-rating">★ 5.0 (28 verified)</span>
+                            </div>
+                            <span class="item-location">Delhi, DL</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="2"
+                            data-title="Gucci Dionysus GG Supreme Shoulder Bag" data-price="124000"
+                            data-image="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 3: Hermès Birkin -->
+                <div class="listing-card" data-category="handbag archive" data-type="archive" data-condition="excellent"
+                    data-repair="none" data-price="0">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="book-open"></i> Museum Archive</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&q=80&w=800"
+                            style="object-position:center; filter:brightness(0.9);" alt="Hermès Birkin 25" />
+                        <div class="archive-overlay">Museum Display Only</div>
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Hermès Birkin 25 Rose Azalée Swift Leather</h3>
+                        <div class="item-price not-for-sale">Archive Piece</div>
+                        <div class="item-specs">
+                            <span>Origin: Paris</span>
+                            <span>•</span>
+                            <span>Year: 2018 (C Stamp)</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#ff3e00">H</div>
+                            <div class="seller-details">
+                                <span class="seller-name">HeritageArchive</span>
+                                <span class="seller-rating">Master Curator</span>
+                            </div>
+                            <span class="item-location">Bangalore, KA</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-secondary full-width view-provenance-btn">View Authenticity
+                            Chain</button>
+                    </div>
+                </div>
+
+                <!-- Item 4: Prada Jacket -->
+                <div class="listing-card" data-category="jacket archive" data-type="sale" data-condition="excellent"
+                    data-repair="none" data-price="142000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> Fabric
+                                Verified</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&q=80&w=800"
+                            alt="Prada Archival Jacket" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Prada Archival Padded Re-Nylon Shirt Jacket</h3>
+                        <div class="item-price">₹1,42,000</div>
+                        <div class="item-specs">
+                            <span>Size: 50 (Large)</span>
+                            <span>•</span>
+                            <span>Material: Recycled Nylon</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">P</div>
+                            <div class="seller-details">
+                                <span class="seller-name">NewDelhi_Boutique</span>
+                                <span class="seller-rating">★ 4.8 (55 verified)</span>
+                            </div>
+                            <span class="item-location">New Delhi, DL</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="4"
+                            data-title="Prada Archival Padded Jacket" data-price="142000"
+                            data-image="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 5: Prada Bag -->
+                <div class="listing-card" data-category="handbag" data-type="sale" data-condition="pristine"
+                    data-repair="none" data-price="185000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> Serial
+                                Verified</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=800"
+                            alt="Prada Re-Edition" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Prada Re-Edition 2005 Re-Nylon Bag</h3>
+                        <div class="item-price">₹1,85,000</div>
+                        <div class="item-specs">
+                            <span>Material: Re-Nylon</span>
+                            <span>•</span>
+                            <span>Hardware: Gold-tone</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#4b5563">P</div>
+                            <div class="seller-details">
+                                <span class="seller-name">MilanLuxury_IN</span>
+                                <span class="seller-rating">★ 4.9 (32 verified)</span>
+                            </div>
+                            <span class="item-location">Mumbai, MH</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="5"
+                            data-title="Prada Re-Edition 2005 Re-Nylon Bag" data-price="185000"
+                            data-image="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 6: Dior Saddle -->
+                <div class="listing-card" data-category="handbag" data-type="sale" data-condition="excellent"
+                    data-repair="none" data-price="248000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="history"></i> 3 Log Entries</span>
+                            <span class="badge sale-tag">20% OFF</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&q=80&w=800"
+                            alt="Dior Saddle Bag" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Christian Dior Blue Dior Oblique Embroidery Saddle Bag</h3>
+                        <div class="price-container">
+                            <div class="item-price current">₹1,98,400</div>
+                            <div class="original-price">₹2,48,000</div>
+                            <div class="badge sale-tag">20% OFF</div>
+                        </div>
+                        <div class="item-specs">
+                            <span>Fabric: Oblique Canvas</span>
+                            <span>•</span>
+                            <span>ID: CD-SB-1192</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">D</div>
+                            <div class="seller-details">
+                                <span class="seller-name">DiorArchive_India</span>
+                                <span class="seller-rating">★ 4.9 (15 verified)</span>
+                            </div>
+                            <span class="item-location">Hyderabad, TS</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="6"
+                            data-title="Christian Dior Oblique Saddle Bag" data-price="198400"
+                            data-image="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 7: Chanel 2.55 -->
+                <div class="listing-card" data-category="handbag archive" data-type="sale" data-condition="pristine"
+                    data-repair="none" data-price="450000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> 100%
+                                Authenticated</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1594223522209-77053556bf65?auto=format&fit=crop&q=80&w=800"
+                            alt="Chanel 2.55 Flap Bag" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Chanel 2.55 Maxi Double Flap Bag - Aged Calfskin</h3>
+                        <div class="item-price">₹4,50,000</div>
+                        <div class="item-specs">
+                            <span>Year: 2021 (Chip)</span>
+                            <span>•</span>
+                            <span>Hardware: Mademoiselle Lock</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">C</div>
+                            <div class="seller-details">
+                                <span class="seller-name">ParisianVault_IN</span>
+                                <span class="seller-rating">★ 5.0 (62 verified)</span>
+                            </div>
+                            <span class="item-location">Bangalore, KA</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="7"
+                            data-title="Chanel 2.55 Maxi Double Flap Bag" data-price="450000"
+                            data-image="https://images.unsplash.com/photo-1594223522209-77053556bf65?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 8: Dior Luster Jacket -->
+                <div class="listing-card" data-category="jacket archive" data-type="sale" data-condition="faded"
+                    data-repair="none" data-price="145000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="history"></i> 5 Log Entries</span>
+                            <span class="badge sale">Collector Piece</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&q=80&w=800"
+                            alt="Dior Homme Luster Leather Jacket" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Dior Homme 'Luster' Calfskin Leather Jacket</h3>
+                        <div class="item-price">₹1,45,000</div>
+                        <div class="item-specs">
+                            <span>Size: 48 (Medium)</span>
+                            <span>•</span>
+                            <span>Era: FW 2003 (HE)</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">D</div>
+                            <div class="seller-details">
+                                <span class="seller-name">Archive_Aesthetic</span>
+                                <span class="seller-rating">★ 5.0 (12 verified)</span>
+                            </div>
+                            <span class="item-location">Berlin, DE</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="8"
+                            data-title="Dior Homme Luster Leather Jacket" data-price="145000"
+                            data-image="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 9: SL Teddy Jacket -->
+                <div class="listing-card" data-category="jacket" data-type="sale" data-condition="excellent"
+                    data-repair="none" data-price="112000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> Authenticated</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&q=80&w=800"
+                            alt="Saint Laurent Teddy Jacket" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Saint Laurent Classic Teddy Varsity Jacket</h3>
+                        <div class="item-price">₹1,12,000</div>
+                        <div class="item-specs">
+                            <span>Size: 52 (Extra Large)</span>
+                            <span>•</span>
+                            <span>Material: Wool / Leather</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">S</div>
+                            <div class="seller-details">
+                                <span class="seller-name">LuxuryResale_UK</span>
+                                <span class="seller-rating">★ 4.8 (110 verified)</span>
+                            </div>
+                            <span class="item-location">London, UK</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="9"
+                            data-title="Saint Laurent Teddy Jacket" data-price="112000"
+                            data-image="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 10: Margiela Artisanal -->
+                <div class="listing-card" data-category="jacket archive" data-type="sale" data-condition="faded"
+                    data-repair="none" data-price="85000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="history"></i> 8 Log Entries</span>
+                            <span class="badge sale">Artisanal</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1536243298747-ea7107556d39?auto=format&fit=crop&q=80&w=800"
+                            alt="Maison Margiela Artisanal" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Maison Margiela Artisanal Deconstructed Denim Shirt</h3>
+                        <div class="item-price">₹85,000</div>
+                        <div class="item-specs">
+                            <span>Size: OS (One Size)</span>
+                            <span>•</span>
+                            <span>Origin: Paris Workshop</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#fff; color:#000; border:1px solid #ccc;">M
+                            </div>
+                            <div class="seller-details">
+                                <span class="seller-name">TheCurated_Archive</span>
+                                <span class="seller-rating">★ 5.0 (5 verified)</span>
+                            </div>
+                            <span class="item-location">Paris, FR</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="10"
+                            data-title="Maison Margiela Artisanal Shirt" data-price="85000"
+                            data-image="https://images.unsplash.com/photo-1536243298747-ea7107556d39?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 11: Rick Owens Parka -->
+                <div class="listing-card" data-category="jacket" data-type="sale" data-condition="pristine"
+                    data-repair="none" data-price="195000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="shield-check"></i> Factory
+                                Receipt</span>
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1548126032-079a0fb9a486?auto=format&fit=crop&q=80&w=800"
+                            alt="Rick Owens Mountain Parka" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Rick Owens Gethsemane Mountain Padded Parka</h3>
+                        <div class="item-price">₹1,95,000</div>
+                        <div class="item-specs">
+                            <span>Size: 46 (Small)</span>
+                            <span>•</span>
+                            <span>Material: Waxed Cotton</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#000">R</div>
+                            <div class="seller-details">
+                                <span class="seller-name">Darklands_Collector</span>
+                                <span class="seller-rating">★ 4.9 (88 verified)</span>
+                            </div>
+                            <span class="item-location">Tokyo, JP</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="11"
+                            data-title="Rick Owens Mountain Parka" data-price="195000"
+                            data-image="https://images.unsplash.com/photo-1548126032-079a0fb9a486?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 12: Margiela Tabi -->
+                <div class="listing-card" data-category="footwear" data-type="sale" data-condition="excellent"
+                    data-repair="none" data-price="92000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history"><i data-lucide="history"></i> 2 Log Entries</span>
+                            <span class="badge sale">Iconic</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1582562124811-c09040d0a901?auto=format&fit=crop&q=80&w=800"
+                            alt="Maison Margiela Tabi Boots" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Maison Margiela 60mm Tabi Leather Boots</h3>
+                        <div class="item-price">₹92,000</div>
+                        <div class="item-specs">
+                            <span>Size: 42 (EU)</span>
+                            <span>•</span>
+                            <span>Material: Lambskin</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#fff; color:#000; border:1px solid #ccc;">M
+                            </div>
+                            <div class="seller-details">
+                                <span class="seller-name">TheTabi_Store</span>
+                                <span class="seller-rating">★ 4.9 (42 verified)</span>
+                            </div>
+                            <span class="item-location">Antwerp, BE</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="12"
+                            data-title="Maison Margiela Tabi Boots" data-price="92000"
+                            data-image="https://images.unsplash.com/photo-1582562124811-c09040d0a901?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Item 13: Visvim Denim -->
+                <div class="listing-card" data-category="denim archive" data-type="sale" data-condition="faded"
+                    data-repair="serial" data-price="78000">
+                    <div class="card-image-wrapper">
+                        <div class="card-badges">
+                            <span class="badge history verified"><i data-lucide="scissors"></i> Sashiko Repaired</span>
+                            <span class="badge history"><i data-lucide="history"></i> 12 Log Entries</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&q=80&w=800"
+                            alt="Visvim Social Sculpture Denim" />
+                        <button class="favorite-btn"><i data-lucide="heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="item-title">Visvim Social Sculpture 01.2 'Sashiko' Damaged Denim</h3>
+                        <div class="item-price">₹78,000</div>
+                        <div class="item-specs">
+                            <span>Size: 32x30</span>
+                            <span>•</span>
+                            <span>Wash: Damage14</span>
+                        </div>
+                        <div class="seller-info">
+                            <div class="seller-avatar" style="background:#4a3728">V</div>
+                            <div class="seller-details">
+                                <span class="seller-name">Indigo_Master</span>
+                                <span class="seller-rating">★ 5.0 (18 verified)</span>
+                            </div>
+                            <span class="item-location">Kyoto, JP</span>
+                        </div>
+                    </div>
+                    <div class="card-footer" style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-secondary full-width view-provenance-btn">Provenance</button>
+                        <button class="btn btn-primary add-to-cart-btn" data-id="13" data-title="Visvim Sashiko Denim"
+                            data-price="78000"
+                            data-image="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&q=80&w=800">
+                            <i data-lucide="shopping-cart" style="width: 16px; height: 16px;"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Quick Foot -->
+    <footer class="market-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Patina. The Provenance-Based Resale Network.</p>
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">How to Document</a>
+                <a href="#">Trust & Safety</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Register Modal -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal-content glass-card">
+            <button class="close-modal" id="closeRegisterModal"><i data-lucide="x"></i></button>
+
+            <!-- Step 1: Email Input for OTP -->
+            <div id="registerStep1">
+                <h2 class="modal-title">Register for Patina</h2>
+                <p class="modal-subtitle">Enter your email to receive an OTP and proceed to get your password.</p>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="regEmailInput" placeholder="collector@vintage.com" />
+                </div>
+                <button class="btn btn-primary full-width modal-btn" id="regSendOtpBtn">Send OTP</button>
+            </div>
+
+            <!-- Step 2: OTP and Password Input -->
+            <div id="registerStep2" style="display: none;">
+                <h2 class="modal-title">Verify & Create Account</h2>
+                <p class="modal-subtitle">We sent a 4-digit code to <strong id="regDisplayEmail"></strong>. Enter it
+                    below and choose a password.</p>
+                <div class="input-group">
+                    <label>One-Time Password</label>
+                    <div class="otp-inputs" id="regOtpInputs">
+                        <input type="text" maxlength="1" class="otp-digit" autocomplete="off" />
+                        <input type="text" maxlength="1" class="otp-digit" autocomplete="off" />
+                        <input type="text" maxlength="1" class="otp-digit" autocomplete="off" />
+                        <input type="text" maxlength="1" class="otp-digit" autocomplete="off" />
+                    </div>
+                </div>
+                <div class="input-group" style="margin-top: 1rem;">
+                    <label>Choose Password</label>
+                    <input type="password" id="regNewPasswordInput" placeholder="••••••••"
+                        style="width: 100%; padding: 0.8rem 1rem; background: #000; border: 1px solid var(--border-color); border-radius: 6px; color: #fff; font-size: 1rem; outline: none; transition: border-color 0.2s;" />
+                </div>
+                <button class="btn btn-primary full-width modal-btn" id="regVerifyOtpBtn"
+                    style="margin-top: 1.5rem;">Create Account</button>
+                <button class="btn btn-secondary full-width modal-btn" id="regBackBtn"
+                    style="margin-top: 0.5rem;">Back</button>
+            </div>
+
+            <!-- Step 3: Success Screen -->
+            <div id="registerStep3" style="display: none; text-align: center;">
+                <h2 class="modal-title">Registration Complete</h2>
+                <p class="modal-subtitle">Your account has been securely created.</p>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 2rem;">You can now log in
+                    using your newly set password.</p>
+                <button class="btn btn-primary full-width modal-btn" id="GoToLoginFromRegBtn">Log In Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-content glass-card">
+            <button class="close-modal" id="closeLoginModal"><i data-lucide="x"></i></button>
+
+            <div id="loginStep1">
+                <h2 class="modal-title">Sign in to Patina</h2>
+                <p class="modal-subtitle">Enter your email and password to login.</p>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="loginEmailInput" placeholder="collector@vintage.com" />
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPasswordInput" placeholder="••••••••"
+                        style="width: 100%; padding: 0.8rem 1rem; background: #000; border: 1px solid var(--border-color); border-radius: 6px; color: #fff; font-size: 1rem; outline: none; transition: border-color 0.2s;" />
+                </div>
+                <button class="btn btn-primary full-width modal-btn" id="loginSubmitBtn">Secure Login</button>
+            </div>
+
+
+
+        </div>
+    </div>
+    <!-- Provenance Modal -->
+    <div class="modal-overlay" id="provenanceModal">
+        <div class="modal-content glass-card" style="max-width: 600px;">
+            <button class="close-modal" id="closeProvenanceModal"><i data-lucide="x"></i></button>
+
+            <div style="margin-bottom: 2rem;">
+                <h2 class="modal-title">Garment Provenance</h2>
+                <div class="badge verified" style="display:inline-flex; align-items:center; gap:0.3rem;"><i
+                        data-lucide="shield-check"></i> Verified Ledger</div>
+                <p class="modal-subtitle" style="margin-top: 0.5rem; text-align: left;">Cryptographic history of
+                    ownership, washes, and repairs.</p>
+            </div>
+
+            <div class="provenance-timeline">
+                <!-- Timeline item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon" style="background:var(--accent);"><i data-lucide="scissors"></i></div>
+                    <div class="timeline-content">
+                        <h4>Sashiko Repair Completed</h4>
+                        <span class="timeline-date">Oct 12, 2023 • Logged by RestoredGoods</span>
+                        <p>Darning on the right knee and custom sashiko reinforcement applied using vintage indigo
+                            thread.</p>
+                    </div>
+                </div>
+                <!-- Timeline item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon" style="background:#3b82f6;"><i data-lucide="droplets"></i></div>
+                    <div class="timeline-content">
+                        <h4>First Wash</h4>
+                        <span class="timeline-date">Jan 05, 2023 • Logged by Original Owner</span>
+                        <p>Standard cold soak using specialized denim wash to preserve contrast.</p>
+                    </div>
+                </div>
+                <!-- Timeline item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon" style="background:#10b981;"><i data-lucide="tag"></i></div>
+                    <div class="timeline-content">
+                        <h4>Original Purchase</h4>
+                        <span class="timeline-date">Nov 18, 2022 • Verified Retailer</span>
+                        <p>Purchased as raw/loomstate denim from authorized dealer.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal-content glass-card" style="max-width: 500px;">
+            <button class="close-modal" id="closeCartModal"><i data-lucide="x"></i></button>
+
+            <div id="cartView" style="padding: 0.5rem;">
+                <h2 class="modal-title" style="margin-bottom: 0.5rem; display: flex; align-items:center; gap:0.8rem;">
+                    <i data-lucide="shopping-bag" style="color: var(--accent); width: 24px;"></i>
+                    Checkout
+                </h2>
+
+                <!-- Step 1: Shipping Address -->
+                <div id="checkoutStep1">
+                    <p class="modal-subtitle">Review items and provide delivery details.</p>
+
+                    <!-- Items Preview with Images -->
+                    <div id="cartItemsList" class="checkout-items-preview">
+                        <!-- Cart items injected here -->
+                    </div>
+
+                    <div class="checkout-form">
+                        <div class="form-group">
+                            <label>Receiver Full Name</label>
+                            <input type="text" id="shipName" placeholder="Sahil Chauhan" />
+                        </div>
+                        <div class="form-group">
+                            <label>Street Address</label>
+                            <input type="text" id="shipAddress" placeholder="123 Vintage Lane" />
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" id="shipCity" placeholder="Los Angeles" />
+                            </div>
+                            <div class="form-group">
+                                <label>Zip / Postal Code</label>
+                                <input type="text" id="shipZip" placeholder="90210" />
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary full-width modal-btn" id="nextToPaymentBtn"
+                        style="margin-top: 2rem;">Proceed to Payment</button>
+                </div>
+
+                <!-- Step 2: Payment (UPI) -->
+                <div id="checkoutStep2" style="display: none;">
+                    <p class="modal-subtitle">Finalize your archival acquisition.</p>
+
+                    <div id="qrContainer"
+                        style="text-align: center; margin-bottom: 1.5rem; padding: 1.5rem; background: #fff; border-radius: 12px; display: block; border: 1px solid #eee; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <p
+                            style="color: #000; font-size: 0.75rem; font-weight: 800; margin-bottom: 0.8rem; text-transform: uppercase;">
+                            Scan with any UPI app to Pay</p>
+                        <img id="qrCodeImg"
+                            src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=upi://pay?pa=sc15767367sahil@oksbi%26pn=SAHIL%20CHAUHAN"
+                            alt="Payment QR Code" style="width: 180px; height: 180px;" />
+                        <div style="margin-top: 1rem; color: #111; font-size: 0.8rem; font-weight: 700;">Merchant: SAHIL
+                            CHAUHAN</div>
+                        <div style="color: #555; font-size: 0.7rem; font-family: monospace;">UPI: sc15767367sahil@oksbi
+                        </div>
+                    </div>
+
+                    <div class="price-distribution">
+                        <div class="summary-row" style="margin-bottom: 1rem;">
+                            <span id="shipSummaryName"
+                                style="color: var(--accent); font-weight: 600; display: flex; align-items: center; gap: 0.5rem;">
+                                <i data-lucide="truck" style="width: 14px;"></i> Shipping to <span></span>
+                            </span>
+                        </div>
+                        <div class="price-row">
+                            <span>Subtotal</span>
+                            <span id="checkoutSubtotal">₹0.00</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Premium Shipping</span>
+                            <span>₹500.00</span>
+                        </div>
+                        <div class="price-row grand-total">
+                            <span>Order Total</span>
+                            <span class="total-amount" id="cartTotal">₹0.00</span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 0.8rem; margin-top: 1.5rem;">
+                        <button class="btn btn-secondary" id="backToAddressBtn" style="flex: 1;"><i
+                                data-lucide="arrow-left"></i></button>
+                        <button class="btn btn-primary" id="checkoutBtn" style="flex: 3;">Complete Purchase</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Success State -->
+            <div id="purchaseSuccess" style="display: none; text-align: center; padding: 1rem 0;">
+                <div class="success-icon"
+                    style="background: rgba(16, 185, 129, 0.1); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: #10b981;">
+                    <i data-lucide="check-circle" style="width: 48px; height: 48px;"></i>
+                </div>
+                <h2 class="modal-title">Purchase Successful!</h2>
+                <p class="modal-subtitle">Your unique garments have been secured.</p>
+                <div
+                    style="background: rgba(203, 163, 101, 0.05); border: 1px dashed var(--accent); padding: 1.25rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <p style="font-size: 0.85rem; color: var(--accent); margin: 0; line-height: 1.5;">An invoice has
+                        been sent from <strong>finance.bennett.edu.in</strong> (Authorized by Sahil Chauhan). Your
+                        archival collection will be dispatched shortly.</p>
+                </div>
+                <button class="btn btn-primary full-width modal-btn" id="closeSuccessBtn">Return to Marketplace</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sell / Document Modal -->
+    <div class="modal-overlay" id="sellModal">
+        <div class="modal-content glass-card">
+            <button class="close-modal" id="closeSellModal"><i data-lucide="x"></i></button>
+
+            <div class="sell-header-center" style="margin-bottom: 0.8rem; text-align: center;">
+                <h2 class="modal-title"
+                    style="display: flex; align-items: center; justify-content: center; gap: 0.6rem; margin-bottom: 0.1rem; font-size: 1.5rem;">
+                    <i data-lucide="plus-circle" style="color: var(--accent); width: 22px;"></i>
+                    Sell A Garment
+                </h2>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); margin: 0;">Document the provenance and list
+                    your piece.</p>
+            </div>
+
+            <div class="sell-modal-grid">
+                <!-- Left: Form -->
+                <div class="sell-form" style="padding-right: 0.8rem;">
+                    <!-- Basic Info -->
+                    <div class="checkout-form">
+                        <div class="sell-form-group">
+                            <label>Brand Name</label>
+                            <i data-lucide="shield"></i>
+                            <input type="text" id="sellBrand" class="has-icon"
+                                placeholder="e.g. Louis Vuitton or Dior" />
+                        </div>
+                        <div class="sell-form-group">
+                            <label>Piece Title</label>
+                            <i data-lucide="tag"></i>
+                            <input type="text" id="sellTitle" class="has-icon"
+                                placeholder="e.g. Vintage 501 Selvedge" />
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="sell-form-group">
+                                <label>Category</label>
+                                <i data-lucide="archive"></i>
+                                <select id="sellCategory" class="has-icon">
+                                    <option value="denim">Selvedge Denim</option>
+                                    <option value="jacket">Jackets</option>
+                                    <option value="sashiko">Sashiko Repaired</option>
+                                    <option value="boots">Vintage Boots</option>
+                                    <option value="archive">Archive Piece</option>
+                                </select>
+                            </div>
+                            <div class="sell-form-group">
+                                <label>Price (₹)</label>
+                                <i data-lucide="indian-rupee"></i>
+                                <input type="number" id="sellPrice" class="has-icon" placeholder="12500" />
+
+                                <div class="sale-toggle">
+                                    <input type="checkbox" id="sellIsSale" style="width: auto;" />
+                                    <label for="sellIsSale" style="margin:0; font-size:0.7rem;">Mark as Sale / Discount
+                                        Item</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sell-form-group">
+                            <label>Upload Item Image</label>
+                            <i data-lucide="upload-cloud"></i>
+                            <div class="upload-area" id="uploadArea">
+                                <input type="file" id="sellImageUpload" accept="image/*" style="display:none;" />
+                                <label for="sellImageUpload"
+                                    style="cursor:pointer; padding: 1.5rem; text-align:center; display:block; background:rgba(255,255,255,0.02); border: 1px dashed var(--border-color); border-radius: 8px;">
+                                    <i data-lucide="image"
+                                        style="width:24px; display:block; margin: 0 auto 0.5rem; position:static;"></i>
+                                    <span style="font-size:0.8rem; color:var(--text-secondary);">Click or Drag to Upload
+                                        Image</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Provenance / History Section -->
+                    <div class="provenance-log-container">
+                        <div class="provenance-log-header">
+                            <h3>Garment Provenance</h3>
+                            <span class="log-count-badge" id="logCountBadge">0 Logs</span>
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 1.2rem;">Detailed
+                            logs increase your garment's value and provenance score.</p>
+
+                        <div id="provenanceLogsList"
+                            style="display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1.5rem;">
+                            <!-- User logs appear here -->
+                        </div>
+
+                        <div class="add-log-box"
+                            style="background: rgba(255,255,255,0.03); border: 1px dashed var(--border-color); padding: 1.2rem; border-radius: 10px;">
+                            <div
+                                style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 0.8rem;">
+                                <select id="logType"
+                                    style="background:rgba(0,0,0,0.4); border:1px solid var(--border-color); border-radius:6px; color:#fff; font-size: 0.8rem; padding: 0.5rem;">
+                                    <option value="repair">Repair / Sashiko</option>
+                                    <option value="wash">Wash / Soak</option>
+                                    <option value="wear">General Wear</option>
+                                    <option value="purchase">Acquisition</option>
+                                </select>
+                                <input type="text" id="logDate" placeholder="Date (Oct 2023)"
+                                    style="padding:0.5rem; background:rgba(0,0,0,0.4); border:1px solid var(--border-color); border-radius:6px; color:#fff; font-size: 0.8rem;" />
+                            </div>
+                            <textarea id="logDesc" placeholder="e.g. Hand-repaired knee with vintage indigo thread..."
+                                style="width: 100%; border: 1px solid var(--border-color); background: rgba(0,0,0,0.4); border-radius: 8px; padding: 0.6rem; color: #fff; height: 50px; font-size: 0.85rem;"></textarea>
+                            <button class="btn btn-outline full-width" id="addProvenanceBtn"
+                                style="margin-top: 0.8rem; font-size: 0.75rem; padding: 0.5rem;">+ Add History
+                                Log</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Live Preview -->
+                <div class="listing-preview-card">
+                    <span class="preview-label">Marketplace Preview</span>
+                    <div id="livePreviewContainer">
+                        <div class="listing-card"
+                            style="width: 100%; margin: 0; pointer-events: none; border-color: var(--accent);">
+                            <div class="card-image-wrapper">
+                                <img id="previewImg"
+                                    src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&q=80&w=800"
+                                    alt="Preview" />
+                                <div class="archive-overlay">Live Preview</div>
+                                <div class="card-badges">
+                                    <span class="badge history" id="previewBadge"><i data-lucide="history"></i> 0
+                                        Logs</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3 class="item-title"><span id="previewBrand"
+                                        style="color:var(--accent); font-weight:800;">BRAND</span> <span
+                                        id="previewTitle">Selvedge Piece Name</span></h3>
+                                <div class="item-price" id="previewPrice">₹0</div>
+                                <div class="item-specs">
+                                    <span>Category: <span id="previewCategory">DENIM</span></span>
+                                </div>
+                                <div class="seller-info"
+                                    style="border-top: 1px solid var(--border-color); padding-top: 0.8rem; margin-top: auto;">
+                                    <div class="seller-avatar" style="background:var(--accent)">U</div>
+                                    <div class="seller-details">
+                                        <span class="seller-name">Current_User</span>
+                                        <span class="seller-rating">New Seller</span>
+                                    </div>
+                                    <span class="item-location">India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p
+                        style="font-size: 0.65rem; color: var(--text-secondary); text-align: center; margin-top: 1rem; line-height: 1.4;">
+                        Your piece will be listed at the top of the feed for maximum exposure.
+                    </p>
+                </div>
+            </div>
+
+            <button class="btn btn-primary full-width modal-btn" id="listItemBtn" style="margin-top: 1.5rem;">Launch
+                Archive Listing</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
